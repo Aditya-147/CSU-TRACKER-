@@ -1,0 +1,21 @@
+
+node_modules/
+dist/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local database and uploaded student data
+data/
+LOGIN_CREDENTIALS.csv
+*.docx
+!README.docx
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+*.log

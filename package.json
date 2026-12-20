@@ -1,0 +1,21 @@
+{
+  "name": "kle-activity-credit-portal-react",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "server": "node server.js",
+    "build": "vite build",
+    "start": "node server.js",
+    "reset-passwords": "node scripts/reset-passwords.js"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "mammoth": "^1.13.0",
+    "pdfjs-dist": "^6.5.438",
+    "react": "latest",
+    "react-dom": "latest",
+    "selenium-webdriver": "^4.55.0",
+    "vite": "latest"
+  }
+}
